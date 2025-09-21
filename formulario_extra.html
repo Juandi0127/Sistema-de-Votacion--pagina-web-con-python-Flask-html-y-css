@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Adicional</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="login">
+        <h1>¡Gracias por votar!</h1>
+        <form method="post" action="/formulario_extra">
+            <input type="hidden" name="candidato" value="{{ candidato }}">
+            <input type="text" name="nombre" placeholder="Nombre completo" required>
+            <input type="number" name="edad" placeholder="Edad" required>
+            <input type="text" name="identificacion" placeholder="Identificación" required>
+            <input type="text" name="telefono" placeholder="Número de teléfono" required>
+            <input type="email" name="gmail" placeholder="Correo Gmail" required>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+    </div>
+</body>
+</html>
